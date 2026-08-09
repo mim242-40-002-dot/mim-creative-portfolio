@@ -27,3 +27,5 @@ Firefox and WebKit executables were not available in the bundled environment. Sa
 ## Portfolio refinement — August 9, 2026
 
 The published-project section was retested after its editorial-grid redesign. All nine cards render without horizontal overflow or missing assets. The All, Web experiences and AI & creative tech filters return 9, 5 and 4 cards respectively; mobile navigation and browser-console checks passed.
+
+The gallery was subsequently refined into three responsive editorial posters. At 768px the lead poster spans the row at approximately 689×323px and the supporting posters form two 336×350px columns; at 390px all three become 343×280px single-column panels. Both layouts passed horizontal-overflow, missing-asset and console checks.
