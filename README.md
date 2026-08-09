@@ -4,7 +4,7 @@ Creative portfolio of Jannatun Nur Mim, an MCT student in Dhaka working across w
 
 ## Live Demo
 
-Deployment URL is recorded here only after GitHub Pages verification.
+[Open the live site](https://mim242-40-002-dot.github.io/mim-creative-portfolio/)
 
 ## Screenshot
 
