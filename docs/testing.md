@@ -23,3 +23,7 @@ Semantic landmarks, a single page heading, labelled controls, visible focus trea
 ## Browser limitations
 
 Firefox and WebKit executables were not available in the bundled environment. Safari hardware testing is unavailable on Windows. Standards-based HTML/CSS/JavaScript and reduced-motion fallbacks are used, but those browsers are recorded as not device-tested rather than claimed as passed.
+
+## Portfolio refinement — August 9, 2026
+
+The published-project section was retested after its editorial-grid redesign. All nine cards render without horizontal overflow or missing assets. The All, Web experiences and AI & creative tech filters return 9, 5 and 4 cards respectively; mobile navigation and browser-console checks passed.
